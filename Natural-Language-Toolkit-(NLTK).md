@@ -12,7 +12,7 @@
 
 - Now, open the PythonShell from Windows Start Menu and type the following command in order to verify NLTK’s installation:
 
-   ``Import nltk``
+     ``Import nltk``
 
 If you get no error, you have successfully installed NLTK on your Windows OS having Python3.
 
@@ -34,3 +34,4 @@ Hence the answer is Queen.
    - First, we need to feed the machines with enough data so that machines can learn from experience.
    - Then machine will create word vectors, by using deep learning algorithms, from the data we fed earlier as well as from its surrounding data.
    - Then by performing simple algebraic operations on these word vectors, machine would be able to provide the answers as human beings.
+
