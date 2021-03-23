@@ -28,7 +28,6 @@ Man is to woman as king is to what?
 We can interpret it easily and answer as follows:
 Man relates to king, so woman can relate to queen.
 Hence the answer is Queen.
-
 ```
 - How humans know what word means what? The answer to this question is that we learn through our experience. But, how do machines/computers learn the same? Let us understand it with following easy steps:
    - First, we need to feed the machines with enough data so that machines can learn from experience.
