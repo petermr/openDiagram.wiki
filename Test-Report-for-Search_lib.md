@@ -236,7 +236,7 @@ finished search
 ![oil186](https://user-images.githubusercontent.com/78352043/115199585-feb8ba80-a110-11eb-910a-e85866ca18d0.png)
 
 5 For dictionary `activity` we will search in proj `plantpart` by running command: `python search_lib.py --dict activity --sect introduction --proj plantpart`
-- Outout:
+- Output:
 ![Dictionary activity](https://user-images.githubusercontent.com/78352043/115200422-d54c5e80-a111-11eb-9d81-3de6e7b8a788.png)
 
 
