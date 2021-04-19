@@ -110,9 +110,9 @@ finished search
 ### Date: 19th April 2021
 ####  TO use search_lib.py
 
--To run search_lib.py in cmd.
--Set directory in your commandline in my case it is `C:\Users\vasan\openDiagram\physchem\python`
--Now run `pyhton search_lib.py --help `
+- To run search_lib.py in cmd.
+- Set directory in your commandline in my case it is `C:\Users\vasan\openDiagram\physchem\python`
+- Now run `pyhton search_lib.py --help `
 -Output
 ```
 C:\Users\vasan\openDiagram\physchem\python>python search_lib.py --help
@@ -147,8 +147,8 @@ optional arguments:
 ### Tested queries
 
 1 For dictionary plant_part we are going to search in the `plantpart` corpus (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/plantpart)
--Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
--Output
+- Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
+- Output
 ```
 C:\Users\vasan\openDiagram\physchem\python>python search_lib.py --dict plant_part --sect introduction --proj plantpart
 running search main
@@ -222,11 +222,12 @@ finished search
 ![Figure_1](https://user-images.githubusercontent.com/78352043/115195584-8ea83580-a10c-11eb-81e1-0687505888b2.png)
 
 2 Create minicorpora in your local system  by downloading 100 papers and perform `ami section`
--In my case my local minicorpora is named part1
--Make changes in `search_lib.py` in line 702 `self.add_with_check(AmiProjects.C_PLANT_PART, os.path.join(HOME, "part1"), "plant parts")`
--Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
--Output
+- In my case my local minicorpora is named part1
+- Make changes in `search_lib.py` in line 702 `self.add_with_check(AmiProjects.C_PLANT_PART, os.path.join(HOME, "part1"), "plant parts")`
+- Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
+- Output
 ![Minicorpora part1](https://user-images.githubusercontent.com/78352043/115197200-599ce280-a10e-11eb-91e4-1373abdec2b2.png)
+
 
 
 
