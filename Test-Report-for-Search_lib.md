@@ -227,6 +227,14 @@ finished search
 - Output
 ![Minicorpora part1](https://user-images.githubusercontent.com/78352043/115197200-599ce280-a10e-11eb-91e4-1373abdec2b2.png)
 
+3 For dictionary `plant_part` we will search in proj `activity` by running command: `python search_lib.py --dict plant_part --sect introduction --proj activity`
+- Output:
+![activity](https://user-images.githubusercontent.com/78352043/115198977-4f7be380-a110-11eb-957f-33bccab423e2.png)
+
+4 For dictionary `plant_part` we will search in proj `oil186` by running command:
+- Output:
+![oil186](https://user-images.githubusercontent.com/78352043/115199585-feb8ba80-a110-11eb-910a-e85866ca18d0.png)
+
 
 
 
