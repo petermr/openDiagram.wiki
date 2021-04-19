@@ -231,7 +231,7 @@ finished search
 - Output:
 ![activity](https://user-images.githubusercontent.com/78352043/115198977-4f7be380-a110-11eb-957f-33bccab423e2.png)
 
-4 For dictionary `plant_part` we will search in proj `oil186` by running command:
+4 For dictionary `plant_part` we will search in proj `oil186` by running command: `python search_lib.py --dict plant_part --sect introduction --proj oil186`
 - Output:
 ![oil186](https://user-images.githubusercontent.com/78352043/115199585-feb8ba80-a110-11eb-910a-e85866ca18d0.png)
 
