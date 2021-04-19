@@ -314,4 +314,9 @@ Code: python search_lib.py --dict activity --sect Introduction METHOD --proj act
 
 ![Figure_6](https://user-images.githubusercontent.com/77184334/115277601-1b311300-a162-11eb-8f1e-394e41aedd51.png)
   
+4. For activity dictionary in the oil186 corpus
+(https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity)
 
+Code: python search_lib.py --dict activity --sect Introduction --proj oil186
+
+![Figure_7](https://user-images.githubusercontent.com/77184334/115281110-4584cf80-a166-11eb-9301-0f33fc4856ca.png)
