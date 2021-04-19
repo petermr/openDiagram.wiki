@@ -148,7 +148,7 @@ optional arguments:
 
 1 For dictionary plant_part we are going to search in the `plantpart` corpus (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/plantpart)
 - Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
-- Output
+-  Output
 ```
 C:\Users\vasan\openDiagram\physchem\python>python search_lib.py --dict plant_part --sect introduction --proj plantpart
 running search main
