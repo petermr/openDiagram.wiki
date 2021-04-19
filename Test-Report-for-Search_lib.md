@@ -223,7 +223,6 @@ finished search
 
 2 Create minicorpora in your local system  by downloading 100 papers and perform `ami section`
 - In my case my local minicorpora is named part1
-- Make changes in `search_lib.py` in line 702 `self.add_with_check(AmiProjects.C_PLANT_PART, os.path.join(HOME, "part1"), "plant parts")`
 - Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
 - Output
 ![Minicorpora part1](https://user-images.githubusercontent.com/78352043/115197200-599ce280-a10e-11eb-91e4-1373abdec2b2.png)
