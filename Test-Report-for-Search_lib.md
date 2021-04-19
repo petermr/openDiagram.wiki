@@ -277,6 +277,30 @@ optional arguments:
                         debugging commands , numbers, (not formalised)
 
 ```
+- run python search_lib.py --demo and you will get
+```
+C:\Users\HP PC\openDiagram\physchem\python>python search_lib.py --demo
+running search main
+args Namespace(dict=None, sect=None, proj=None, patt=None, demo=[], loglevel='foo', plot=True, nosearch=False, maxbars=25, languages=['en'], debug=None)
+cmd sys.argv ['search_lib.py', '--demo']
+interpreted from cmd arg.demo []
+DEMOS
+RUN DEMOS: []
+no demo given, choose from  dict_keys(['diffprot', 'ethics', 'fig_caption', 'invasive', 'luke', 'matthew', 'plant', 'worcester', 'word'])
+END DEMO
+finished search
+
+```
+- Example:
+1. Running search_lib with '--demo luke'
+ code: python search_lib.py --demo luke
+
+![Figure_1](https://user-images.githubusercontent.com/77184334/115273054-b626ee80-a15c-11eb-8191-eaf4d63b2cf3.png)
+![Figure_2](https://user-images.githubusercontent.com/77184334/115273219-e5d5f680-a15c-11eb-9c52-90d1591a634c.png)
+![Figure_3](https://user-images.githubusercontent.com/77184334/115273320-0605b580-a15d-11eb-9d81-b6925323dd7a.png)
+![Figure_4](https://user-images.githubusercontent.com/77184334/115273378-17e75880-a15d-11eb-88f0-4c4651a51b9c.png)
+
+
 
 
   
