@@ -105,6 +105,129 @@ finished search
 ![luke3](https://user-images.githubusercontent.com/70321942/115189670-792f0d80-a104-11eb-9453-15024189ba92.png)
 ![luke4](https://user-images.githubusercontent.com/70321942/115189699-85b36600-a104-11eb-9f8e-adaa116e89a9.png)
 
+### Tester2: Vasant Kumar
+### OS: Windows 10
+### Date: 19th April 2021
+####  TO use search_lib.py
+
+-To run search_lib.py in cmd.
+-Set directory in your commandline in my case it is `C:\Users\vasan\openDiagram\physchem\python`
+-Now run `pyhton search_lib.py --help `
+-Output
+```
+C:\Users\vasan\openDiagram\physchem\python>python search_lib.py --help
+running search main
+usage: search_lib.py [-h] [-d [DICT ...]] [-s [SECT ...]] [-p [PROJ ...]] [--patt PATT [PATT ...]] [--demo [DEMO ...]]
+                     [-l LOGLEVEL] [--plot] [--nosearch] [--maxbars [MAXBARS]] [--languages LANGUAGES [LANGUAGES ...]]
+                     [--debug DEBUG [DEBUG ...]]
+
+Search sections with dictionaries and patterns
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -d [DICT ...], --dict [DICT ...]
+                        dictionaries to search with, empty gives list
+  -s [SECT ...], --sect [SECT ...]
+                        sections to search; empty gives all
+  -p [PROJ ...], --proj [PROJ ...]
+                        projects to search; empty will give list
+  --patt PATT [PATT ...]
+                        patterns to search with; regex may need quoting
+  --demo [DEMO ...]     simple demos (NYI). empty gives list. May need downloading corpora
+  -l LOGLEVEL, --loglevel LOGLEVEL
+                        debug level (NYI)
+  --plot                plot params (NYI)
+  --nosearch            search (NYI)
+  --maxbars [MAXBARS]   max bars on plot (NYI)
+  --languages LANGUAGES [LANGUAGES ...]
+                        languages (NYI)
+  --debug DEBUG [DEBUG ...]
+                        debugging commands , numbers, (not formalised)
+```
+### Tested queries
+
+1 For dictionary plant_part we are going to search in the `plantpart` corpus (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/plantpart)
+-Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
+-Output
+```
+C:\Users\vasan\openDiagram\physchem\python>python search_lib.py --dict plant_part --sect introduction --proj plantpart
+running search main
+args Namespace(dict=['plant_part'], sect=['introduction'], proj=['plantpart'], patt=None, demo=None, loglevel='foo', plot=True, nosearch=False, maxbars=25, languages=['en'], debug=None)
+cmd sys.argv ['search_lib.py', '--dict', 'plant_part', '--sect', 'introduction', '--proj', 'plantpart']
+interpreted from cmd arg.demo None
+project files not available for  C:\Users\vasan\openDiagram\python\diagrams\satish\cct
+project files not available for  C:\Users\vasan\openVirus\miniproject\disease\1-part
+project files not available for  C:\Users\vasan\worcester\synthesis
+project files not available for  C:\Users\vasan\worcester\explosion
+commandline args
+dicts ['plant_part'] <class 'list'>
+sects ['introduction'] <class 'list'>
+projs ['plantpart'] <class 'list'>
+patterns None <class 'NoneType'>
+args> Namespace(dict=['plant_part'], sect=['introduction'], proj=['plantpart'], patt=None, demo=None, loglevel='foo', plot=True, nosearch=False, maxbars=25, languages=['en'], debug=None)
+dict_name: plant_part
+***** project C:\Users\vasan\CEVOpen\minicorpora\plantpart
+_DESC <class 'str'> introduction or background; looks for these words anywhere in file titles
+PROJ <class 'str'> C:\Users\vasan\CEVOpen\minicorpora\plantpart
+TREE <class 'str'> *
+SECTS <class 'str'> **
+SUBSECT <class 'str'> *introduction*
+SUBSUB <class 'str'> **
+FILE <class 'str'> *
+SUFFIX <class 'str'> xml
+glob {'_DESC': 'introduction or background; looks for these words anywhere in file titles', 'PROJ': 'C:\\Users\\vasan\\CEVOpen\\minicorpora\\plantpart', 'TREE': '*', 'SECTS': '**', 'SUBSECT': '*introduction*', 'SUBSUB': '**', 'FILE': '*', 'SUFFIX': 'xml'} => C:\Users\vasan\CEVOpen\minicorpora\plantpart/*/**/*introduction*/**/*.xml
+_DESC <class 'str'> introduction or background; looks for these words anywhere in file titles
+PROJ <class 'str'> C:\Users\vasan\CEVOpen\minicorpora\plantpart
+TREE <class 'str'> *
+SECTS <class 'str'> **
+SUBSECT <class 'str'> *background*
+SUBSUB <class 'str'> **
+FILE <class 'str'> *
+SUFFIX <class 'str'> xml
+glob {'_DESC': 'introduction or background; looks for these words anywhere in file titles', 'PROJ': 'C:\\Users\\vasan\\CEVOpen\\minicorpora\\plantpart', 'TREE': '*', 'SECTS': '**', 'SUBSECT': '*background*', 'SUBSUB': '**', 'FILE': '*', 'SUFFIX': 'xml'} => C:\Users\vasan\CEVOpen\minicorpora\plantpart/*/**/*background*/**/*.xml
+files 1216
+***** section_files introduction 1216
+file C:\Users\vasan\CEVOpen\minicorpora\plantpart\PMC7238414\sections\1_body\0_1__introduction\0_title.xml
+findfont: Font family ['Helvetica'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['Helvetica'] not found. Falling back to DejaVu Sans.
+tool: C:\Users\vasan\CEVOpen\dictionary\eoPlantPart\eoplant_part
+ [('seed', 82), ('fruit', 69), ('herb', 30), ('leaf', 30), ('root', 22), ('flowering', 19), ('rhizome', 19), ('heartwood', 17), ('peel', 17), ('flower', 12), ('berry', 9), ('bark', 9), ('wood', 8), ('resin', 6), ('shoot', 5), ('trichomes', 5), ('xylem', 4), ('grass', 4), ('panicle', 4), ('calyx', 4), ('epidermis', 4), ('ovary', 3), ('petiole', 2), ('stigma', 2), ('corona', 2), ('placenta', 2)]
+MOVE make_dictionary
+<dictionary title='C:\Users\vasan\CEVOpen\dictionary\eoPlantPart\eoplant_part'>
+  <entry term=`shoot'/>
+  <entry term=`herb'/>
+  <entry term=`heartwood'/>
+  <entry term=`xylem'/>
+  <entry term=`leaf'/>
+  <entry term=`seed'/>
+  <entry term=`berry'/>
+  <entry term=`wood'/>
+  <entry term=`root'/>
+  <entry term=`resin'/>
+  <entry term=`trichomes'/>
+  <entry term=`fruit'/>
+  <entry term=`peel'/>
+  <entry term=`flowering'/>
+  <entry term=`grass'/>
+  <entry term=`flower'/>
+  <entry term=`bark'/>
+  <entry term=`rhizome'/>
+  <entry term=`ovary'/>
+  <entry term=`panicle'/>
+  <entry term=`calyx'/>
+  <entry term=`epidermis'/>
+</dictionary>
+finished search
+```
+![Figure_1](https://user-images.githubusercontent.com/78352043/115195584-8ea83580-a10c-11eb-81e1-0687505888b2.png)
+
+2 Create minicorpora in your local system  by downloading 100 papers and perform `ami section`
+-In my case my local minicorpora is named part1
+-Make changes in `search_lib.py` in line 702 `self.add_with_check(AmiProjects.C_PLANT_PART, os.path.join(HOME, "part1"), "plant parts")`
+-Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
+-Output
+![Minicorpora part1](https://user-images.githubusercontent.com/78352043/115197200-599ce280-a10e-11eb-91e4-1373abdec2b2.png)
+
 
 
 
