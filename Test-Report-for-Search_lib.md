@@ -307,5 +307,11 @@ Code: python search_lib.py --dict invasive_plant --sect Method --proj invasive
 
 ![Figure_5](https://user-images.githubusercontent.com/77184334/115275146-1323a400-a15f-11eb-866d-fd8c411da177.png)
 
+3. For activity dictionary- activity corpus.
+(https://github.com/petermr/CEVOpen/tree/master/minicorpora/activity)
+
+Code: python search_lib.py --dict activity --sect Introduction METHOD --proj activity
+
+![Figure_6](https://user-images.githubusercontent.com/77184334/115277601-1b311300-a162-11eb-8f1e-394e41aedd51.png)
   
 
