@@ -10,7 +10,7 @@
    - `--proj` gives number of hardcoded corpora / projects including **['liion10', 'ffml20', 'oil26', 'oil186', 'cct', 'disease', 'diffprot' 'worc_synth', 'worc_explosion', 'activity', 'hydrodistil', 'invasive', 'plantpart']**
 
 #### Running Search_lib(pyami) in commandline 
-- Open `search_lib` file at specific path to my case: `C:\Users\DELL\Radhu\openDiagram\physchem\python` om command line.
+- Open `search_lib` file at specific path to my case: `C:\Users\DELL\Radhu\openDiagram\physchem\python` on command line.
 - Run python search_lib.py --help 
 ```
 C:\Users\DELL\openDiagram\physchem\python>python search_lib.py --help
