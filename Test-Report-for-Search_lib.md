@@ -300,8 +300,12 @@ finished search
 ![Figure_3](https://user-images.githubusercontent.com/77184334/115273320-0605b580-a15d-11eb-9d81-b6925323dd7a.png)
 ![Figure_4](https://user-images.githubusercontent.com/77184334/115273378-17e75880-a15d-11eb-88f0-4c4651a51b9c.png)
 
+2. For invasive_plant dictionary we are searching in the invasive corpus for section method.
+(https://github.com/petermr/CEVOpen/tree/master/minicorpora/invasive)
 
+Code: python search_lib.py --dict invasive_plant --sect Method --proj invasive
 
+![Figure_5](https://user-images.githubusercontent.com/77184334/115275146-1323a400-a15f-11eb-866d-fd8c411da177.png)
 
   
 
