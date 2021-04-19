@@ -2,12 +2,6 @@
 ### OS: Windows 10
 ### Date: 19th April 2021
 #### search_lib.py
-- Download PAPERS into PROJECTS , find SECTIONS and index with (DICTIONARIES) into a searchable KNOWLEDGEBASE and analyse for new INSIGHTS.
-
-   - The scheme is:
-````
-search SECTIONS in PROJECTS with (DICTIONARIES and/or PATTERNS) with (DISPLAY and/or ANALYSIS) options
-````
 - General code syntax: `python search_lib.py --dict --sect --proj`
    - `--dict` gives main core dictionaries **['activity', 'country', 'disease', 'compound', 'plant', 'plant_genus', 'organization', 'plant_compound', 'plant_part', 'invasive_plant']**
 
