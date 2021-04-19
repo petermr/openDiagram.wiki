@@ -78,24 +78,32 @@ finished search
 ![oil186(METHOD)](https://user-images.githubusercontent.com/70321942/115185288-2a31aa00-a0fd-11eb-9c7b-5ce27c04fb15.png)
 ![activity_METHOD](https://user-images.githubusercontent.com/70321942/115185323-39185c80-a0fd-11eb-90c4-4252cd1072bb.png)
 
-4. For `plant_part` dictionary we are searching in the `plantpart corpus` section `introduction` and `method` (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/plantpart)
+4. For `activity` dictionary we are searching in the `plantpart corpus` section `introduction` and `method` 
+(PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/plantpart)
+
+   Query code: `python search_lib.py --dict activity --sect introduction METHOD --proj plantpart`
+![activity(plant_part_intro)](https://user-images.githubusercontent.com/70321942/115192473-7b936680-a108-11eb-9f35-a91dab22bbf2.png)
+![activity(plant_part_method)](https://user-images.githubusercontent.com/70321942/115192512-8bab4600-a108-11eb-9081-4d58e32d98bd.png)
+
+
+5. For `plant_part` dictionary we are searching in the `plantpart corpus` section `introduction` and `method` (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/plantpart)
 
    Query code: `python search_lib.py --dict plant_part --sect introduction METHOD --proj plantpart`
 ![Plantpart(INTRO)](https://user-images.githubusercontent.com/70321942/115190501-bcd64700-a105-11eb-81ca-39b20a6f64f5.png)
 ![Plantpart(METHOD)](https://user-images.githubusercontent.com/70321942/115190574-dc6d6f80-a105-11eb-8e0e-102e776587af.png)
 
-5. For `plant_compound` dictionary we are searching in the `oil186 corpus` section `introduction` and `method` (PATH:https://github.com/petermr/CEVOpen/tree/master/searches/oil186)
+6. For `plant_compound` dictionary we are searching in the `oil186 corpus` section `introduction` and `method` (PATH:https://github.com/petermr/CEVOpen/tree/master/searches/oil186)
 
    Query code: `python search_lib.py --dict plant_compound --sect introduction METHOD --proj oil186`
 ![Plantcompound(INTRO)](https://user-images.githubusercontent.com/70321942/115191090-98c73580-a106-11eb-85cf-877dd2af0c56.png)
 ![Plantcompound(METHOD)](https://user-images.githubusercontent.com/70321942/115191285-d9bf4a00-a106-11eb-9325-c30bb1125d92.png)
 
-6. For `invasive_plant` dictionary we are searching in the `invasive corpus` for section `method` (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/invasive)
+7. For `invasive_plant` dictionary we are searching in the `invasive corpus` for section `method` (PATH:https://github.com/petermr/CEVOpen/tree/master/minicorpora/invasive)
   
    Query code: `python search_lib.py --dict invasive_plant --sect METHOD --proj invasive`
 ![Invasive(METHOD)](https://user-images.githubusercontent.com/70321942/115191810-8ef20200-a107-11eb-8300-523fb7a5d8c7.png)
 
-7. Running search_lib with `--demo luke`
+8. Running search_lib with `--demo luke`
    
    Query code: `python search_lib.py --demo luke`
 ![luke1](https://user-images.githubusercontent.com/70321942/115189629-6288b680-a104-11eb-87f9-49589302c5ab.png)
