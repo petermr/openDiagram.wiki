@@ -239,7 +239,44 @@ finished search
 - Output:
 ![Dictionary activity](https://user-images.githubusercontent.com/78352043/115200422-d54c5e80-a111-11eb-9d81-3de6e7b8a788.png)
 
+### Tester3: Kanishka Parashar
+### OS: Windows 10
+### Date: 19 April 2021
+### run: search_lib.py in commandline
+- Open search_lib.py file to the specific path in computer : C:\Users\HP PC\openDiagram\physchem\python on cmd
+- run python search_lib.py --help and you will get
 
+```
+C:\Users\HP PC\openDiagram\physchem\python>python search_lib.py --help
+running search main
+usage: search_lib.py [-h] [-d [DICT ...]] [-s [SECT ...]] [-p [PROJ ...]] [--patt PATT [PATT ...]] [--demo [DEMO ...]]
+                     [-l LOGLEVEL] [--plot] [--nosearch] [--maxbars [MAXBARS]] [--languages LANGUAGES [LANGUAGES ...]]
+                     [--debug DEBUG [DEBUG ...]]
+
+Search sections with dictionaries and patterns
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -d [DICT ...], --dict [DICT ...]
+                        dictionaries to search with, empty gives list
+  -s [SECT ...], --sect [SECT ...]
+                        sections to search; empty gives all
+  -p [PROJ ...], --proj [PROJ ...]
+                        projects to search; empty will give list
+  --patt PATT [PATT ...]
+                        patterns to search with; regex may need quoting
+  --demo [DEMO ...]     simple demos (NYI). empty gives list. May need downloading corpora
+  -l LOGLEVEL, --loglevel LOGLEVEL
+                        debug level (NYI)
+  --plot                plot params (NYI)
+  --nosearch            search (NYI)
+  --maxbars [MAXBARS]   max bars on plot (NYI)
+  --languages LANGUAGES [LANGUAGES ...]
+                        languages (NYI)
+  --debug DEBUG [DEBUG ...]
+                        debugging commands , numbers, (not formalised)
+
+```
 
 
   
