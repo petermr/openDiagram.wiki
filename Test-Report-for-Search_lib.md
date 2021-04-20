@@ -219,7 +219,7 @@ MOVE make_dictionary
 </dictionary>
 finished search
 ```
-![Figure_1](https://user-images.githubusercontent.com/78352043/115195584-8ea83580-a10c-11eb-81e1-0687505888b2.png)
+![Figure_2](https://user-images.githubusercontent.com/78352043/115387972-f5a31880-a1f8-11eb-95ca-be1351b12c87.png)
 
 2 Create minicorpora in your local system  by downloading 100 papers and perform `ami section`
 - In my case my local minicorpora is named part1
