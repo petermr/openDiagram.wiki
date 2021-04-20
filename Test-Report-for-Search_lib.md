@@ -229,11 +229,11 @@ finished search
 
 3 For dictionary `plant_part` we will search in proj `activity` by running command: `python search_lib.py --dict plant_part --sect introduction --proj activity`
 - Output:
-![activity](https://user-images.githubusercontent.com/78352043/115198977-4f7be380-a110-11eb-957f-33bccab423e2.png)
+![activity](https://user-images.githubusercontent.com/78352043/115389685-03599d80-a1fb-11eb-9d10-7214060e249b.png)
 
 4 For dictionary `plant_part` we will search in proj `oil186` by running command: `python search_lib.py --dict plant_part --sect introduction --proj oil186`
 - Output:
-![oil186](https://user-images.githubusercontent.com/78352043/115199585-feb8ba80-a110-11eb-910a-e85866ca18d0.png)
+![oil186](https://user-images.githubusercontent.com/78352043/115389956-57fd1880-a1fb-11eb-8971-dcdb69493ad0.png)
 
 5 For dictionary `activity` we will search in proj `plantpart` by running command: `python search_lib.py --dict activity --sect introduction --proj plantpart`
 - Output:
