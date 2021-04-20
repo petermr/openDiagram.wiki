@@ -225,7 +225,7 @@ finished search
 - In my case my local minicorpora is named part1
 - Run `python search_lib.py --dict plant_part --sect introduction --proj plantpart`
 - Output
-![Minicorpora part1](https://user-images.githubusercontent.com/78352043/115197200-599ce280-a10e-11eb-91e4-1373abdec2b2.png)
+![Minicorpora part1](https://user-images.githubusercontent.com/78352043/115389107-4ff0a900-a1fa-11eb-8aad-9157f686881b.png)
 
 3 For dictionary `plant_part` we will search in proj `activity` by running command: `python search_lib.py --dict plant_part --sect introduction --proj activity`
 - Output:
