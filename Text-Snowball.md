@@ -19,21 +19,23 @@ Why not arxiv?
 * set relevancy metric (e.g. Caption contains "cyclic voltammogram" or other precise terms) image pixel characteristics.
 * small precise rapid
 * query pygetpapers with a relevant query (AND OR NOT) (maybe fairly general) and TERMS (OR'ed cyclic voltammetry) NOT generator
+(AG to add dictionary-> TERMS)
 * download small corpus (<= 100 papers)
 * rapidly inspect these for frequent relevant terms 
-- RAKE / YAKE (adjust phrase length)
-- human eyeballs
+- RAKE / YAKE (adjust phrase length) (SH report)
+- human eyeballs (dictionary editor - GUI started - PMR)
 - SPacy
-* triage the list
-* create/append to list of terms
+* triage the list (human/GUI) - proto-dictionary
+* create/append to list of terms 
 * repeat until we get enough, or give up
 
 now we have a list of terms
-* create dictionary from terms
+* term
+* create dictionary from terms (ami3 -> ?pyami  (NYI-PMR))
 
-* section the paper (e.g. methods and figures)
+* section the paper (e.g. methods and figures) (PMR - ALL test)
 
-* retrieve images and display 
+* retrieve images (ami3 and possibly pyami/pdfminer) and image captions (section) and display (PMR)
 
 * GUI / browser display
 
@@ -67,6 +69,33 @@ INFO: Total number of hits for the query are 2675
 Now snowball
 
 * download 100 papers and examine for additional precision terms (OR) 
+
+
+
+# tools
+
+(Open Notebook Science)
+
+driven by real queries
+
+## pygetpapers 
+
+* Testing with CV queries (ALL) - results on wiki
+* download PDFs
+* supplemental data (determine "caption")
+
+## pyami
+
+* commandline-driven
+* section (works but needs uploading)
+* download sections for term extraction (SH and PMR) 
+* search by caption OK, but link to image (NYI)
+* extract images from PDF (ami)
+
+
+## docanalysis
+
+* ami output -> TERMS
 
 
 
