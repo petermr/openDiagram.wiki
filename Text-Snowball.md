@@ -8,7 +8,9 @@ Why not arxiv?
 
 (We 
 
-* query pygetpapers with a relevant query (AND OR NOT) (maybe fairly general) and TERMS (cyclic voltammetry) NOT generator
+* set relevancy metric (e.g. Caption contains "cyclic voltammogram" or other precise terms) image pixel characteristics.
+* small precise rapid
+* query pygetpapers with a relevant query (AND OR NOT) (maybe fairly general) and TERMS (OR'ed cyclic voltammetry) NOT generator
 * download small corpus (<= 100 papers)
 * rapidly inspect these for frequent relevant terms 
 - RAKE / YAKE (adjust phrase length)
@@ -20,6 +22,18 @@ Why not arxiv?
 
 now we have a list of terms
 * create dictionary from terms
+
+* section the paper (e.g. methods and figures)
+
+* retrieve images 
+
+* GUI / browser display
+
+* resurrect old examples of extracting curves from diagrams
+
+(emphasize generality - plants + terpenes + genes - everything is reusable) - climate , 
+
+
 
 # demo
 
