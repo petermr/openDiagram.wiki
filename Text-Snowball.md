@@ -1,6 +1,14 @@
 # Text snowball
 
-Goal. To create a list of terms (words and phrases) which are effective at searching the literature for a desired topic.
+## Goal
+
+* To create a list of terms (words and phrases) which are effective at searching the literature for a desired topic (cyclic voltammetry/batteries).
+* to snowball the precision (and repeat query)
+* to download and section the papers
+* to extract images
+* to triage images (NYI)
+* to demo extraction of curves -> tables
+
 
 Why not arxiv?
 
@@ -25,7 +33,7 @@ now we have a list of terms
 
 * section the paper (e.g. methods and figures)
 
-* retrieve images 
+* retrieve images and display 
 
 * GUI / browser display
 
