@@ -29,4 +29,24 @@ Choose voltammetry
 
 Use EPMC
 
+````
+pygetpapers -q "cyclic voltammetry" -n
+INFO: Final query is cyclic voltammetry
+INFO: Total number of hits for the query are 30078
+````
+refine 
+
+````
+pygetpapers -q "(cyclic voltammetry) AND (lithium ion)" -n
+INFO: Final query is (cyclic voltammetry) AND (lithium ion)
+INFO: Total number of hits for the query are 2675
+````
+
+Now snowball
+
+* download 100 papers and examine for additional precision terms (OR) 
+
+
+
+
 
