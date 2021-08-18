@@ -21,4 +21,12 @@ Why not arxiv?
 now we have a list of terms
 * create dictionary from terms
 
+# demo
+
+Set up on Google Collab
+
+Choose voltammetry 
+
+Use EPMC
+
 
