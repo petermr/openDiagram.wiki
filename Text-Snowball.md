@@ -47,6 +47,10 @@ now we have a list of terms
 
 # demo
 
+github.com/petermr/battery_demo
+
+(package all core dictionaries and projects) - either pyami or battery_demo
+
 Set up on Google Collab
 
 Choose voltammetry 
@@ -70,6 +74,17 @@ Now snowball
 
 * download 100 papers and examine for additional precision terms (OR) 
 
+battery cathode anode
+````
+pygetpapers -q "(cyclic voltammetry) AND (lithium ion)" --terms extra_terms.txt voltammetry_dict.xml -n
+```
+
+=>> docanalysis
+
+````
+py4ami -p ${battery_demo} --dict ${cyclic_v}
+````
+add sections and extract images and classify captions
 
 
 # tools
